@@ -33,7 +33,7 @@
 
 | Day | Product | Status | Live URL | GitHub | Morning Video | Evening Video | Monetization Angle |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 01 | Text Cleaner — CleanPaste | In Progress | — | — | No | No | Clipboard/Chrome extension pro + custom agency/CMS presets |
+| 01 | Text Cleaner — CleanPaste | In Progress | Pending deploy | [Source](tools/day-01-cleanpaste) | No | No | Clipboard/Chrome extension pro + custom agency/CMS presets |
 | 02 | Word & Character Counter | Planned | — | — | No | No | TBD |
 | 03 | Case Converter | Planned | — | — | No | No | TBD |
 | 04 | QR Code Generator | Planned | — | — | No | No | TBD |
