@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanPaste: Free Text Cleaner — Strip Formatting, AI &amp; PDF Breaks</title>
+  <meta name="description" content="Clean messy text in one click. Remove ChatGPT Markdown, hidden zero-width spaces, broken PDF line wraps, and HTML tags—100% privately in your browser.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="RigelSpur">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://cleanpaste.rigelspur.dev/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RigelSpur — CleanPaste">
+  <meta property="og:title" content="CleanPaste: Free Online Text Cleaner for AI Drafts, PDFs &amp; Hidden Unicode">
+  <meta property="og:description" content="Paste messy text from ChatGPT, PDFs, or websites and strip formatting, invisible zero-width spaces, smart quotes, and broken lines in one click.">
+  <meta property="og:url" content="https://cleanpaste.rigelspur.dev/">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CleanPaste: Free Text Cleaner — Strip Formatting, AI &amp; PDF Breaks">
+  <meta name="twitter:description" content="Remove ChatGPT Markdown, hidden Unicode characters, broken PDF line wraps, and extra spaces 100% locally in your browser.">
+
+  <!-- Structured Data Graph (Matches Visible Page Content) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cleanpaste.rigelspur.dev/#organization",
+        "name": "RigelSpur",
+        "url": "https://cleanpaste.rigelspur.dev/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cleanpaste.rigelspur.dev/#website",
+        "name": "CleanPaste by RigelSpur",
+        "url": "https://cleanpaste.rigelspur.dev/",
+        "publisher": {
+          "@id": "https://cleanpaste.rigelspur.dev/#organization"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://cleanpaste.rigelspur.dev/#app",
+        "name": "CleanPaste Online Text Cleaner",
+        "url": "https://cleanpaste.rigelspur.dev/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Works in any modern desktop or mobile browser.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "creator": {
+          "@id": "https://cleanpaste.rigelspur.dev/#organization"
+        },
+        "description": "Free browser-based text cleaner that removes ChatGPT Markdown syntax, invisible Unicode characters (U+200B, U+00A0, BOM), broken PDF line wraps, HTML tags, smart quotes, and duplicate lines with zero server uploads.",
+        "featureList": [
+          "One-click AI and ChatGPT Markdown cleaner",
+          "Invisible Unicode and zero-width space detector and remover",
+          "PDF hard line-wrap fixer with paragraph preservation",
+          "Safe HTML tag and entity stripper",
+          "Smart quote and em-dash normalization",
+          "Duplicate line removal and alphabetical sorting",
+          "100% client-side execution with live character and fix counters"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://cleanpaste.rigelspur.dev/#howto",
+        "name": "How to Clean Messy Text Online with CleanPaste",
+        "description": "Strip unwanted formatting, Markdown, PDF line breaks, and hidden Unicode characters in three steps.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Paste your messy text",
+            "text": "Paste copied text from ChatGPT, Claude, PDFs, Google Docs, emails, or web pages into the input box."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Pick a one-click preset or custom rules",
+            "text": "Choose a preset such as AI / ChatGPT Clean, PDF Line Fixer, Strict Plain Text, Hidden Unicode Purge, or List & Data Clean, or toggle individual cleaning rules."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Copy or download clean text",
+            "text": "Inspect the live cleanup summary and hidden character breakdown, then copy the clean text to your clipboard or download it as a .txt file."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cleanpaste.rigelspur.dev/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is my text private when I use CleanPaste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CleanPaste runs 100% inside your browser using local JavaScript. Your pasted text is never uploaded, stored, or logged on any remote server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I remove ChatGPT formatting and Markdown stars?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Select the AI / ChatGPT Clean preset and paste your draft. CleanPaste automatically strips heading hashes, bold and italic asterisks, inline backticks, blockquote markers, and AI citation brackets while preserving your actual words and snake_case variable names."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CleanPaste remove invisible Unicode and zero-width spaces?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CleanPaste scans for and purges hidden Unicode characters including Zero-Width Space (U+200B), Zero-Width Non-Joiner (U+200C), Zero-Width Joiner (U+200D), Byte Order Mark (U+FEFF), Soft Hyphen (U+00AD), and Non-Breaking Space (U+00A0), and displays a live badge showing exactly which codes were found."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I fix jagged line breaks copied from a PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Click the PDF Line Fixer preset. CleanPaste joins mid-sentence line breaks into smooth paragraphs, reconnects hyphenated word splits across lines, and keeps intentional blank-line paragraph breaks intact."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it safe to paste HTML snippets into CleanPaste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CleanPaste removes HTML tags, script/style blocks, and entities using pure text pattern processing without rendering HTML in the browser DOM, while leaving plain-text math expressions like 5 < 10 intact."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use CleanPaste for free on desktop and mobile?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CleanPaste is completely free with no login, no word limits, and a responsive layout built for both desktop workflows and mobile browsers."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="cleaner.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tool-workbench">Skip to text cleaner</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CleanPaste home">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span class="brand-text">
+          <strong>CleanPaste</strong>
+          <small>by RigelSpur</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Page sections">
+        <a href="#tool-workbench">Cleaner</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#hidden-chars-guide">Hidden Chars</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="privacy-badge" title="All text processing happens locally in your browser">
+          100% Client-Side
+        </span>
+        <button type="button" id="theme-toggle" class="btn-icon" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <span id="theme-icon" aria-hidden="true">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Above-the-Fold Tool Workbench -->
+    <section id="tool-workbench" class="workbench-section">
+      <div class="container">
+        <div class="hero-compact">
+          <h1>Free Online Text Cleaner</h1>
+          <p class="hero-subtitle">
+            Strip <strong>ChatGPT Markdown</strong>, fix jagged <strong>PDF line breaks</strong>, purge <strong>invisible zero-width spaces</strong>, and remove <strong>HTML formatting</strong> in one click—with zero server uploads.
+          </p>
+        </div>
+
+        <!-- Preset Mode Bar -->
+        <div class="preset-bar" role="group" aria-label="Smart cleaning presets">
+          <span class="bar-label">Smart Presets:</span>
+          <button type="button" class="preset-btn is-active" data-preset="ai" aria-pressed="true">
+            AI / ChatGPT Clean
+          </button>
+          <button type="button" class="preset-btn" data-preset="pdf" aria-pressed="false">
+            PDF Line Fixer
+          </button>
+          <button type="button" class="preset-btn" data-preset="plain" aria-pressed="false">
+            Strict Plain Text
+          </button>
+          <button type="button" class="preset-btn" data-preset="invisible" aria-pressed="false">
+            Hidden Unicode Purge
+          </button>
+          <button type="button" class="preset-btn" data-preset="list" aria-pressed="false">
+            List &amp; Data Clean
+          </button>
+        </div>
+        <p id="preset-description" class="preset-desc">
+          Strips Markdown, AI citation tags, hidden Unicode, smart quotes, and extra spacing.
+        </p>
+
+        <!-- Action Toolbar -->
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <label class="toggle-switch">
+              <input type="checkbox" id="auto-clean-toggle" checked>
+              <span>Auto-Clean on Input/Paste</span>
+            </label>
+            <button type="button" id="clean-now-btn" class="btn btn-primary">
+              Clean Text
+            </button>
+          </div>
+          <div class="toolbar-right">
+            <button type="button" id="load-sample-btn" class="btn btn-secondary">
+              Load Messy Sample
+            </button>
+            <button type="button" id="use-output-btn" class="btn btn-secondary" title="Move cleaned output back into input for another pass">
+              Re-Clean Output
+            </button>
+            <button type="button" id="clear-btn" class="btn btn-ghost">
+              Clear
+            </button>
+          </div>
+        </div>
+
+        <!-- Dual Editor Panes -->
+        <div class="editor-grid">
+          <div class="editor-card">
+            <div class="pane-header">
+              <label for="input-text" class="pane-title">1. Messy Input</label>
+              <span id="input-metrics" class="metrics-pill">0 chars · 0 words · 0 lines</span>
+            </div>
+            <textarea
+              id="input-text"
+              class="text-area"
+              rows="12"
+              spellcheck="false"
+              placeholder="Paste text from ChatGPT, Claude, PDFs, Word, emails, or web pages here..."
+              aria-describedby="input-metrics"
+            ></textarea>
+          </div>
+
+          <div class="editor-card">
+            <div class="pane-header">
+              <label for="output-text" class="pane-title">2. Cleaned Output</label>
+              <span id="output-metrics" class="metrics-pill">0 chars · 0 words · 0 lines</span>
+            </div>
+            <textarea
+              id="output-text"
+              class="text-area text-area-output"
+              rows="12"
+              readonly
+              spellcheck="false"
+              placeholder="Your cleaned, ready-to-paste text will appear here instantly..."
+              aria-describedby="output-metrics"
+            ></textarea>
+            <div class="output-actions">
+              <button type="button" id="copy-btn" class="btn btn-success">
+                Copy Clean Text
+              </button>
+              <button type="button" id="download-btn" class="btn btn-secondary">
+                Download .txt
+              </button>
+              <span id="action-status" class="status-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Cleanup Breakdown & Hidden Unicode Inspector -->
+        <div class="diagnostics-card" aria-live="polite">
+          <div class="diagnostics-summary">
+            <div class="stat-box">
+              <span class="stat-label">Total Fixes</span>
+              <strong id="stat-total" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Hidden Unicode</span>
+              <strong id="stat-invisible" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Markdown</span>
+              <strong id="stat-markdown" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">HTML / Entities</span>
+              <strong id="stat-html" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Smart Quotes</span>
+              <strong id="stat-quotes" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">PDF Lines Joined</span>
+              <strong id="stat-lines" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Spaces Collapsed</span>
+              <strong id="stat-spaces" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Duplicates Removed</span>
+              <strong id="stat-dupes" class="stat-value">0</strong>
+            </div>
+          </div>
+
+          <div id="hidden-inspector" class="hidden-inspector">
+            <span class="inspector-title">Hidden Unicode Inspector:</span>
+            <span id="hidden-inspector-empty" class="inspector-empty">
+              No hidden characters detected yet. Paste text to scan for U+200B, U+00A0, BOM, and soft hyphens.
+            </span>
+            <div id="hidden-chips" class="hidden-chips"></div>
+          </div>
+        </div>
+
+        <!-- Custom Granular Rules Panel -->
+        <details class="rules-panel" open>
+          <summary class="rules-summary">
+            Customize Cleaning Rules <span class="rules-hint">(auto-syncs with presets)</span>
+          </summary>
+          <div class="rules-grid">
+            <fieldset class="rule-group">
+              <legend>Markup &amp; Hidden Characters</legend>
+              <label class="rule-item">
+                <input type="checkbox" data-option="removeInvisible" checked>
+                <span>Remove invisible Unicode &amp; zero-width spaces</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="stripMarkdown" checked>
+                <span>Strip Markdown (<code>**bold**</code>, <code>###</code>, citations)</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="stripHtml" checked>
+                <span>Strip HTML tags &amp; decode entities</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="normalizeQuotesDashes" checked>
+                <span>Convert smart quotes &amp; em-dashes to plain ASCII</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="rule-group">
+              <legend>Whitespace &amp; PDFs</legend>
+              <label class="rule-item">
+                <input type="checkbox" data-option="unwrapLines">
+                <span>Fix broken PDF line wraps (preserve paragraphs)</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="trimLines" checked>
+                <span>Trim leading &amp; trailing spaces per line</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="collapseSpaces" checked>
+                <span>Collapse multiple spaces, tabs &amp; excess gaps</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="removeEmptyLines">
+                <span>Remove all blank / empty lines</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="rule-group">
+              <legend>Lists &amp; Data</legend>
+              <label class="rule-item">
+                <input type="checkbox" data-option="removeDuplicateLines">
+                <span>Remove duplicate lines</span>
+              </label>
+              <label class="rule-item">
+                <input type="checkbox" data-option="sortLines">
+                <span>Sort lines alphabetically (A–Z)</span>
+              </label>
+            </fieldset>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Below-the-Fold SEO & Educational Content (Inverted Pyramid) -->
+    <section id="use-cases" class="content-section">
+      <div class="container">
+        <h2>5 Copy-Paste Messes CleanPaste Fixes in One Click</h2>
+        <p class="section-lead">
+          Generic space removers only collapse double spaces. CleanPaste targets the real formatting bugs introduced by AI chatbots, PDF viewers, rich-text editors, and messy web pages.
+        </p>
+
+        <div class="cards-grid">
+          <article id="preset-ai" class="info-card">
+            <h3>1. Clean ChatGPT, Claude &amp; Gemini Drafts</h3>
+            <p>
+              Pasting from AI tools into Gmail, LinkedIn, Word, or a CMS leaves behind Markdown artifacts like <code>###</code> headings, <code>**bold**</code> asterisks, bullet symbols, curly typography, and citation tags such as <code>【12†source】</code>. CleanPaste removes the syntax while keeping <code>snake_case</code> identifiers untouched.
+            </p>
+            <div class="example-pair">
+              <div><strong>Before:</strong> <code>### **Launch Plan** — Use `clean_paste`【4†source】</code></div>
+              <div><strong>After:</strong> <code>Launch Plan - Use clean_paste</code></div>
+            </div>
+            <button type="button" class="link-btn js-apply-preset" data-preset="ai">Try AI Clean Preset →</button>
+          </article>
+
+          <article id="preset-pdf" class="info-card">
+            <h3>2. Fix Jagged PDF Line Breaks</h3>
+            <p>
+              Text copied from multi-column PDFs breaks mid-sentence with hard returns and split words like <code>docu-ment</code>. The <strong>PDF Line Fixer</strong> rejoins wrapped sentences and hyphenated splits while preserving intentional double-newline paragraph breaks.
+            </p>
+            <div class="example-pair">
+              <div><strong>Before:</strong> <code>Every line in a PDF ends with a bro-\nken wrap.</code></div>
+              <div><strong>After:</strong> <code>Every line in a PDF ends with a broken wrap.</code></div>
+            </div>
+            <button type="button" class="link-btn js-apply-preset" data-preset="pdf">Try PDF Fixer Preset →</button>
+          </article>
+
+          <article id="preset-invisible" class="info-card">
+            <h3>3. Purge Invisible Zero-Width Unicode</h3>
+            <p>
+              Hidden characters like Zero-Width Spaces (<code>U+200B</code>), Soft Hyphens (<code>U+00AD</code>), and Byte Order Marks (<code>U+FEFF</code>) silently break JSON payloads, SQL queries, URLs, and CMS search indexing. CleanPaste detects every hidden code point and lists them in the live inspector.
+            </p>
+            <button type="button" class="link-btn js-apply-preset" data-preset="invisible">Try Unicode Purge Preset →</button>
+          </article>
+
+          <article id="preset-plain" class="info-card">
+            <h3>4. Strip HTML Tags &amp; Web Formatting</h3>
+            <p>
+              Need clean plain text from a webpage or email newsletter? CleanPaste strips HTML tags, scripts, styles, and entities like <code>&amp;nbsp;</code> and <code>&amp;mdash;</code> without executing markup or mangling mathematical inequalities like <code>5 &lt; 10</code>.
+            </p>
+            <button type="button" class="link-btn js-apply-preset" data-preset="plain">Try Plain Text Preset →</button>
+          </article>
+
+          <article id="preset-list" class="info-card">
+            <h3>5. Deduplicate &amp; Normalize Lists</h3>
+            <p>
+              Clean keyword lists, email exports, or CSV columns by trimming trailing spaces on every line, stripping blank rows, removing duplicate entries, and optionally sorting alphabetically from A to Z.
+            </p>
+            <button type="button" class="link-btn js-apply-preset" data-preset="list">Try List Clean Preset →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hidden-chars-guide" class="content-section alt-bg">
+      <div class="container">
+        <h2>Common Invisible Characters CleanPaste Removes</h2>
+        <p class="section-lead">
+          These non-printing Unicode characters are invisible in most editors yet frequently break code, spreadsheets, and SEO metadata:
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Code Point</th>
+                <th>Character Name</th>
+                <th>Common Source</th>
+                <th>What It Breaks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>U+200B</code></td>
+                <td>Zero-Width Space</td>
+                <td>AI chat outputs, web copy, rich editors</td>
+                <td>Exact keyword matching, URLs, code compilers</td>
+              </tr>
+              <tr>
+                <td><code>U+00A0</code></td>
+                <td>Non-Breaking Space (<code>&amp;nbsp;</code>)</td>
+                <td>Google Docs, Word, HTML pages</td>
+                <td>CSV delimiters, regex whitespace checks, code indentation</td>
+              </tr>
+              <tr>
+                <td><code>U+FEFF</code></td>
+                <td>Byte Order Mark (BOM)</td>
+                <td>Windows/Excel exports, UTF-8 files</td>
+                <td>JSON parsers, shell scripts, API keys</td>
+              </tr>
+              <tr>
+                <td><code>U+00AD</code></td>
+                <td>Soft Hyphen</td>
+                <td>PDFs, e-books, justified web layouts</td>
+                <td>Search queries, string equality, copy-pasted identifiers</td>
+              </tr>
+              <tr>
+                <td><code>U+200C</code> / <code>U+200D</code></td>
+                <td>Zero-Width Non-Joiner / Joiner</td>
+                <td>AI formatting, emoji/script sequences</td>
+                <td>Database uniqueness checks, tokenizers, word counts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="content-section">
+      <div class="container">
+        <h2>How to Clean Text in 3 Steps</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Paste Your Messy Text</h3>
+            <p>Paste copied text from ChatGPT, Claude, PDFs, Google Docs, emails, or web pages into the input box.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Pick a Preset or Toggle Rules</h3>
+            <p>Choose a smart preset like <em>AI / ChatGPT Clean</em> or <em>PDF Line Fixer</em>, or customize individual cleaning toggles.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Copy or Download Clean Text</h3>
+            <p>Review the live cleanup breakdown and hidden character badges, then copy your clean text or download it as a <code>.txt</code> file.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="content-section alt-bg">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is my text private when I use CleanPaste?</summary>
+            <p>Yes. CleanPaste runs 100% inside your browser using local JavaScript. Your pasted text is never uploaded, stored, or logged on any remote server.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I remove ChatGPT formatting and Markdown stars?</summary>
+            <p>Select the <strong>AI / ChatGPT Clean</strong> preset and paste your draft. CleanPaste automatically strips heading hashes, bold and italic asterisks, inline backticks, blockquote markers, and AI citation brackets while preserving your actual words and <code>snake_case</code> variable names.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does CleanPaste remove invisible Unicode and zero-width spaces?</summary>
+            <p>Yes. CleanPaste scans for and purges hidden Unicode characters including Zero-Width Space (<code>U+200B</code>), Zero-Width Non-Joiner (<code>U+200C</code>), Zero-Width Joiner (<code>U+200D</code>), Byte Order Mark (<code>U+FEFF</code>), Soft Hyphen (<code>U+00AD</code>), and Non-Breaking Space (<code>U+00A0</code>), and displays a live badge showing exactly which codes were found.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How can I fix jagged line breaks copied from a PDF?</summary>
+            <p>Click the <strong>PDF Line Fixer</strong> preset. CleanPaste joins mid-sentence line breaks into smooth paragraphs, reconnects hyphenated word splits across lines, and keeps intentional blank-line paragraph breaks intact.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is it safe to paste HTML snippets into CleanPaste?</summary>
+            <p>Yes. CleanPaste removes HTML tags, script/style blocks, and entities using pure text pattern processing without rendering HTML in the browser DOM, while leaving plain-text math expressions like <code>5 &lt; 10</code> intact.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use CleanPaste for free on desktop and mobile?</summary>
+            <p>Yes. CleanPaste is completely free with no login, no word limits, and a responsive layout built for both desktop workflows and mobile browsers.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CleanPaste</strong> — Day 1 of <strong>100 Days, 100 Tools</strong> by <strong>RigelSpur</strong>.
+        <p class="footer-note">
+          Built with zero external tracking, zero ads, and 100% client-side processing. Need custom bulk text sanitization or automated publishing workflows for your team? Let’s talk.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#preset-ai">AI Cleaner</a>
+        <a href="#preset-pdf">PDF Fixer</a>
+        <a href="#preset-invisible">Zero-Width Remover</a>
+        <a href="#preset-plain">Strip HTML</a>
+        <a href="#preset-list">List Deduplicator</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

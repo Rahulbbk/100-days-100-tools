@@ -1,0 +1,16 @@
+{
+  "name": "CleanPaste — Free Online Text Cleaner",
+  "short_name": "CleanPaste",
+  "description": "Clean ChatGPT Markdown, broken PDF line wraps, invisible Unicode characters, HTML tags, and extra spaces privately in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
