@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cleanpaste.rigelspur.dev/sitemap.xml
+Sitemap: https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/sitemap.xml

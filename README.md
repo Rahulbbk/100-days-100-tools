@@ -48,7 +48,7 @@ Every tool in this repository must meet all 10 standards before being marked **C
 
 | Day | Tool | Status | Live URL | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | Text Cleaner — CleanPaste | In Progress | Pending deploy | [day-01-cleanpaste](tools/day-01-cleanpaste) |
+| 01 | Text Cleaner — CleanPaste | Deployed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/) | [day-01-cleanpaste](tools/day-01-cleanpaste) |
 | 02 | Word & Character Counter | Planned | — | — |
 | 03 | Case Converter | Planned | — | — |
 | 04 | QR Code Generator | Planned | — | — |

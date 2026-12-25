@@ -5,8 +5,8 @@
 | Metric | Current | Day 30 Target |
 | :--- | :--- | :--- |
 | **Products Completed** | 0 | 30 |
-| **Products Deployed (Pending Polish/Check)** | 0 | — |
-| **Products In Progress** | 1 | — |
+| **Products Deployed (Pending Polish/Check)** | 1 | — |
+| **Products In Progress** | 0 | — |
 | **Videos Published (Morning + Evening)** | 0 | 60 |
 | **YouTube Views / Subscribers** | 0 / 0 | — |
 | **Instagram Reach / Followers** | 0 / 0 | — |
@@ -33,7 +33,7 @@
 
 | Day | Product | Status | Live URL | GitHub | Morning Video | Evening Video | Monetization Angle |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 01 | Text Cleaner — CleanPaste | In Progress | Pending deploy | [Source](tools/day-01-cleanpaste) | No | No | Clipboard/Chrome extension pro + custom agency/CMS presets |
+| 01 | Text Cleaner — CleanPaste | Deployed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/) | [Source](tools/day-01-cleanpaste) | No | No | Clipboard/Chrome extension pro + custom agency/CMS presets |
 | 02 | Word & Character Counter | Planned | — | — | No | No | TBD |
 | 03 | Case Converter | Planned | — | — | No | No | TBD |
 | 04 | QR Code Generator | Planned | — | — | No | No | TBD |

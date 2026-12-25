@@ -2,8 +2,8 @@
 
 > **Strip ChatGPT Markdown, fix broken PDF line wraps, purge invisible Unicode characters, and remove HTML formatting in one click—100% locally in your browser.**
 
-- **Live URL:** *(Pending deployment — ready to deploy to Cloudflare Pages)*
-- **Status:** In Progress (Built & locally verified; awaiting public deploy + evening video)
+- **Live URL:** [https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/)
+- **Status:** Deployed (Live on GitHub Pages; awaiting evening video to mark Completed)
 - **Part of:** [RigelSpur — 100 Days, 100 Tools](../../README.md)
 
 ## Problem It Solves
@@ -44,11 +44,11 @@ node --test tools/day-01-cleanpaste/cleaner.test.js
 python -m http.server 8000 -d tools/day-01-cleanpaste
 ```
 
-## Deployment Checklist (Before Switching Canonical URL)
+## Deployment & Search Indexing
 
-1. Deploy `tools/day-01-cleanpaste/` directly via **Cloudflare Pages** (zero build command, output directory = `tools/day-01-cleanpaste`).
-2. Update the placeholder `https://cleanpaste.rigelspur.dev/` URL in `index.html` (`canonical`, `og:url`, JSON-LD), `robots.txt`, and `sitemap.xml` to your real live domain.
-3. Submit `sitemap.xml` in **Google Search Console** and **Bing Webmaster Tools** right after launch.
+- Hosted live on **GitHub Pages** from `main` at `https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/`.
+- Canonical URL, `robots.txt`, `sitemap.xml`, and JSON-LD `@graph` all point to the live GitHub Pages URL (can be updated anytime if moved to a custom `.com` domain or Cloudflare Pages).
+- Submit `https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/sitemap.xml` in **Google Search Console** to trigger indexing.
 
 ## Testing Checklist
 
@@ -56,7 +56,7 @@ python -m http.server 8000 -d tools/day-01-cleanpaste
 - [x] Desktop viewport tested (`1065x908`) with zero console errors
 - [x] Mobile viewport tested (`390x844`) with zero horizontal overflow
 - [x] JSON-LD and meta tag lengths validated
-- [ ] Public URL deployed and live smoke test verified
+- [x] Public URL deployed and live smoke test verified
 
 ## Monetization Strategy
 
