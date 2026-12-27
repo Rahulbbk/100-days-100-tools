@@ -4,10 +4,10 @@
 
 | Metric | Current | Day 30 Target |
 | :--- | :--- | :--- |
-| **Products Completed** | 0 | 30 |
-| **Products Deployed (Pending Polish/Check)** | 1 | — |
+| **Products Completed** | 1 | 30 |
+| **Products Deployed (Pending Polish/Check)** | 0 | — |
 | **Products In Progress** | 0 | — |
-| **Videos Published (Morning + Evening)** | 0 | 60 |
+| **Videos Published (Morning + Evening)** | 2 (IG Reels; YT Shorts ready) | 60 |
 | **YouTube Views / Subscribers** | 0 / 0 | — |
 | **Instagram Reach / Followers** | 0 / 0 | — |
 | **Website Visitors (Total / Returning)** | 0 / 0 | 100+ |
@@ -33,7 +33,7 @@
 
 | Day | Product | Status | Live URL | GitHub | Morning Video | Evening Video | Monetization Angle |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 01 | Text Cleaner — CleanPaste | Deployed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/) | [Source](tools/day-01-cleanpaste) | No | No | Clipboard/Chrome extension pro + custom agency/CMS presets |
+| 01 | Text Cleaner — CleanPaste | Completed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/) | [Source](tools/day-01-cleanpaste) | IG Live (YT Ready) | IG Live (YT Ready) | Clipboard/Chrome extension pro + custom agency/CMS presets |
 | 02 | Word & Character Counter | Planned | — | — | No | No | TBD |
 | 03 | Case Converter | Planned | — | — | No | No | TBD |
 | 04 | QR Code Generator | Planned | — | — | No | No | TBD |
@@ -68,7 +68,11 @@
 
 ## Daily Log
 
-*(Add one entry at the end of each day.)*
+### Day 01 — CleanPaste (2026-12-27)
+- **Status:** Completed — built, tested (`6/6` unit tests + desktop/mobile browser QA), deployed live on GitHub Pages, verified in Google Search Console, showcased on portfolio, and published Morning + Evening Reels on Instagram (`b127_plays`).
+- **Visitors / Revenue:** Pending analytics check / $0.00
+- **Lessons Learned:** Rebranded `ToolSprint` → `RigelSpur` after verifying `ToolSprint` was taken; upgraded voiceover from `gTTS` to local `kokoro-onnx` (`am_michael`); tightened Evening Demo Reel to 27s with live Before/After UI crops on Frame 1.
+- **Next Target:** `Start Day 2` / `Plan tomorrow` — Word & Character Counter (and cross-post Day 1 `.mp4`s to YouTube Shorts).
 
 ### Day 00 — Setup (2026-12-24)
 - **Status:** Completed workspace foundation (`README.md`, `PROGRESS.md`, `templates/TOOL_README_TEMPLATE.md`, `.gitignore`).

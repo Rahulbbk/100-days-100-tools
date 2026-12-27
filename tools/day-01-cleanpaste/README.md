@@ -3,7 +3,7 @@
 > **Strip ChatGPT Markdown, fix broken PDF line wraps, purge invisible Unicode characters, and remove HTML formatting in one click—100% locally in your browser.**
 
 - **Live URL:** [https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/)
-- **Status:** Deployed (Live on GitHub Pages; awaiting evening video to mark Completed)
+- **Status:** Completed (Live on GitHub Pages, Google Search Console indexed, Morning + Evening Reels published on Instagram)
 - **Part of:** [RigelSpur — 100 Days, 100 Tools](../../README.md)
 
 ## Problem It Solves
