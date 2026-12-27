@@ -34,7 +34,7 @@
 | Day | Product | Status | Live URL | GitHub | Morning Video | Evening Video | Monetization Angle |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 01 | Text Cleaner — CleanPaste | Completed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/) | [Source](tools/day-01-cleanpaste) | IG Live (YT Ready) | IG Live (YT Ready) | Clipboard/Chrome extension pro + custom agency/CMS presets |
-| 02 | Word & Character Counter | Deployed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/) | [Source](tools/day-02-wordpulse) | IG Scheduled (6 PM) | No | SEO/Creator Chrome extension bundle + custom CMS QA widgets |
+| 02 | Word & Character Counter | Deployed | [Live](https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/) | [Source](tools/day-02-wordpulse) | IG Scheduled (6 PM) | IG Scheduled (9 PM) | SEO/Creator Chrome extension bundle + custom CMS QA widgets |
 | 03 | Case Converter | Planned | — | — | No | No | TBD |
 | 04 | QR Code Generator | Planned | — | — | No | No | TBD |
 | 05 | JSON Formatter | Planned | — | — | No | No | TBD |
