@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/sitemap.xml

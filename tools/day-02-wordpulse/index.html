@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordPulse: Free Word &amp; Character Counter — SEO, Social &amp; Script Timer</title>
+  <meta name="description" content="Count words, characters, Google SERP pixel width, social cutoffs, readability, and Shorts speaking time (150 WPM) instantly—100% privately in your browser.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="RigelSpur">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RigelSpur — WordPulse">
+  <meta property="og:title" content="WordPulse: Free Word &amp; Character Counter with Live SEO &amp; Social Limits">
+  <meta property="og:description" content="Check word count, Google title pixel width, Instagram 125-char hook folds, X weighted characters, keyword density, and Shorts script timing in one click.">
+  <meta property="og:url" content="https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="WordPulse: Word, Character, SEO &amp; Shorts Script Counter">
+  <meta name="twitter:description" content="Free client-side word counter with live Google, Instagram, YouTube, LinkedIn, and X limits plus 150 WPM Shorts script timing.">
+
+  <!-- Structured Data Graph (Matches Visible Page Content) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://rahulbbk.github.io/100-days-100-tools/#organization",
+        "name": "RigelSpur",
+        "url": "https://rahulbbk.github.io/100-days-100-tools/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/#website",
+        "name": "WordPulse by RigelSpur",
+        "url": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/",
+        "publisher": {
+          "@id": "https://rahulbbk.github.io/100-days-100-tools/#organization"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/#app",
+        "name": "WordPulse Word & Character Counter",
+        "url": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Works in any modern desktop or mobile browser.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "creator": {
+          "@id": "https://rahulbbk.github.io/100-days-100-tools/#organization"
+        },
+        "description": "Free client-side word and character counter featuring Google SERP title pixel estimation, Instagram/YouTube/LinkedIn/X character limits, Flesch readability scoring, keyword density, and Shorts speaking time calculation.",
+        "featureList": [
+          "Live word, character, sentence, paragraph, and line counts",
+          "Google SEO title pixel width (~600px) and meta description checker",
+          "Instagram, YouTube, LinkedIn, and weighted X (Twitter) limit meters",
+          "Adjustable Shorts and Reels speaking time estimator (default 150 WPM)",
+          "Flesch Reading Ease score and top keyword density breakdown",
+          "Hidden Unicode detector linked to CleanPaste"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/#howto",
+        "name": "How to Check Word Count and Platform Cutoffs with WordPulse",
+        "description": "Measure length, SEO pixel width, readability, and video script pacing in three quick steps.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Type or paste your text",
+            "text": "Write or paste an article, SEO title, social caption, or YouTube Shorts script into the editor."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Check live platform bars and pacing",
+            "text": "Watch real-time limits for Google titles, meta descriptions, Instagram 125-character hooks, X weighted characters, and speaking duration at your chosen WPM pace."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Refine keywords, copy, or export",
+            "text": "Review readability and keyword density, strip hidden Unicode via CleanPaste if alerted, and copy your final text or export a JSON stats summary."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does WordPulse upload or store my writing on a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. WordPulse calculates every word count, pixel width, and readability score locally inside your browser. Draft auto-saving uses only your own browser localStorage and can be cleared anytime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Google SEO Title show pixels as well as characters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google truncates search result titles by horizontal pixel width (roughly 600px on desktop) rather than a strict character number. Wide letters like W and M take more space than narrow letters like i and l, so WordPulse estimates both characters and pixels."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does WordPulse calculate YouTube Shorts and Reels speaking time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By default WordPulse estimates spoken script length at 150 words per minute—the practical pace for punchy short-form narration—and lets you switch between 130, 150, or 180 WPM while flagging scripts under 60 seconds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are X (Twitter) weighted characters counted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On standard X posts (280 limit), WordPulse follows X weighting rules: URLs count as 23 characters regardless of link length, standard Latin text counts as 1, and emojis or CJK characters count as 2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if WordPulse flags hidden Unicode characters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hidden characters like zero-width spaces (U+200B) or non-breaking spaces copied from AI tools or PDFs can skew character counts and break code. Click the built-in CleanPaste link to strip them in one click."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="counter.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tool-workbench">Skip to word counter</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="WordPulse home">
+        <span class="brand-mark" aria-hidden="true">WP</span>
+        <span class="brand-text">
+          <strong>WordPulse</strong>
+          <small>by RigelSpur</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Page sections">
+        <a href="#tool-workbench">Counter</a>
+        <a href="#platform-table">Limits Table</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="../day-01-cleanpaste/" class="nav-crosslink">Day 1: CleanPaste</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="privacy-badge" title="All analysis runs locally in your browser">
+          100% Client-Side
+        </span>
+        <button type="button" id="theme-toggle" class="btn-icon" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <span id="theme-icon" aria-hidden="true">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="tool-workbench" class="workbench-section">
+      <div class="container">
+        <div class="hero-compact">
+          <h1>Free Word &amp; Character Counter</h1>
+          <p class="hero-subtitle">
+            Count <strong>words, characters &amp; sentences</strong> live while checking <strong>Google SERP pixel width</strong>, <strong>Instagram/LinkedIn cutoffs</strong>, <strong>readability</strong>, and <strong>Shorts speaking time</strong>.
+          </p>
+        </div>
+
+        <!-- Live Core Metrics Strip -->
+        <div class="metrics-grid" aria-live="polite">
+          <div class="metric-card">
+            <span class="metric-label">Words</span>
+            <strong id="m-words" class="metric-value">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Characters</span>
+            <strong id="m-chars" class="metric-value">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">No Spaces</span>
+            <strong id="m-chars-nospace" class="metric-value">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Sentences / Paras</span>
+            <strong id="m-sent-para" class="metric-value">0 / 0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Read Time (200 WPM)</span>
+            <strong id="m-read-time" class="metric-value">0s</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Speak / Short Time</span>
+            <div class="speak-wrap">
+              <strong id="m-speak-time" class="metric-value">0s</strong>
+              <span id="short-badge" class="short-badge" hidden>Short Ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toolbar & Pace / Goal Controls -->
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <div class="pace-group" role="group" aria-label="Speaking pace in words per minute">
+              <span class="control-label">Pace:</span>
+              <button type="button" class="pace-btn" data-wpm="130">130 WPM</button>
+              <button type="button" class="pace-btn is-active" data-wpm="150">150 Shorts</button>
+              <button type="button" class="pace-btn" data-wpm="180">180 Fast</button>
+            </div>
+
+            <label class="goal-control" for="word-goal">
+              <span>Word Goal:</span>
+              <input id="word-goal" type="number" min="0" max="50000" step="25" placeholder="e.g. 150" aria-label="Target word count goal">
+            </label>
+          </div>
+
+          <div class="toolbar-right">
+            <button type="button" id="sample-btn" class="btn btn-secondary">Load Sample</button>
+            <button type="button" id="copy-btn" class="btn btn-primary">Copy Text</button>
+            <button type="button" id="download-txt-btn" class="btn btn-secondary">Save .txt</button>
+            <button type="button" id="export-json-btn" class="btn btn-secondary">Stats .json</button>
+            <button type="button" id="clear-btn" class="btn btn-ghost">Clear</button>
+          </div>
+        </div>
+
+        <!-- Optional Word Goal Progress Bar -->
+        <div id="goal-bar-wrap" class="goal-bar-wrap" hidden>
+          <div class="goal-bar-header">
+            <span id="goal-status-text">0 / 0 words (0%)</span>
+          </div>
+          <div class="progress-track">
+            <div id="goal-bar-fill" class="progress-fill ok" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Hidden Unicode Synergy Banner -->
+        <div id="hidden-alert" class="hidden-alert" hidden role="status">
+          <span id="hidden-alert-text"></span>
+          <a href="../day-01-cleanpaste/" class="alert-link">Clean them in CleanPaste (Day 1) →</a>
+        </div>
+
+        <!-- Main Editor -->
+        <div class="editor-card">
+          <div class="pane-header">
+            <label for="text-input" class="pane-title">Paste or Write Your Draft</label>
+            <span id="action-status" class="status-feedback" role="status" aria-live="polite"></span>
+          </div>
+          <textarea
+            id="text-input"
+            class="text-area"
+            rows="11"
+            placeholder="Paste your SEO title, Instagram caption, YouTube script, LinkedIn post, or article draft here..."
+          ></textarea>
+          <div class="editor-footer">
+            <span id="line-avg-stats" class="sub-metrics">0 lines · Avg word: 0 chars · Avg sentence: 0 words</span>
+            <a href="../day-01-cleanpaste/" class="cross-cta">Messy AI stars or PDF breaks? Strip them in CleanPaste →</a>
+          </div>
+        </div>
+
+        <!-- Platform Limit Bars & Readability/Keywords -->
+        <div class="insights-grid">
+          <section class="panel-card" aria-labelledby="platform-heading">
+            <h2 id="platform-heading" class="panel-title">Live SEO &amp; Social Cutoffs</h2>
+            <div id="platform-bars" class="platform-list"></div>
+          </section>
+
+          <section class="panel-card" aria-labelledby="readability-heading">
+            <h2 id="readability-heading" class="panel-title">Readability &amp; Top Keywords</h2>
+
+            <div class="readability-row">
+              <div>
+                <span class="sub-label">Flesch Reading Ease</span>
+                <div class="readability-score-wrap">
+                  <strong id="flesch-score" class="readability-score">—</strong>
+                  <span id="flesch-label" class="readability-pill">Add text to score</span>
+                </div>
+              </div>
+              <div>
+                <span class="sub-label">Google SERP Title Width</span>
+                <strong id="pixel-width-readout" class="pixel-readout">0px / 600px</strong>
+              </div>
+            </div>
+
+            <h3 class="sub-heading">Top Keywords (excluding stop words)</h3>
+            <p id="keywords-empty" class="empty-note">Start typing to analyze keyword frequency and density.</p>
+            <ul id="keywords-list" class="keywords-list"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Below-the-Fold Reference Table & SEO/GEO Content -->
+    <section id="platform-table" class="content-section alt-bg">
+      <div class="container">
+        <h2>2026 SEO &amp; Social Media Character Limit Cheat Sheet</h2>
+        <p class="section-lead">
+          Avoid truncated Google search snippets and hidden social hooks. WordPulse tracks these active limits automatically as you type:
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Platform / Surface</th>
+                <th>Visible / Safe Target</th>
+                <th>Maximum Limit</th>
+                <th>What Happens Above Fold</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google SEO Title</strong></td>
+                <td>50–60 chars (~600px)</td>
+                <td>~600px desktop width</td>
+                <td>Ellipses (<code>...</code>) or Google rewrites title from H1</td>
+              </tr>
+              <tr>
+                <td><strong>Google Meta Description</strong></td>
+                <td>120 chars (mobile) / 140–160 (desktop)</td>
+                <td>~160 chars</td>
+                <td>Truncated snippet hides call-to-action on phones</td>
+              </tr>
+              <tr>
+                <td><strong>Instagram Caption</strong></td>
+                <td>125 chars (opening hook)</td>
+                <td>2,200 chars • 5 hashtags max</td>
+                <td>Feed folds behind <code>...more</code> after ~125 chars</td>
+              </tr>
+              <tr>
+                <td><strong>YouTube Title</strong></td>
+                <td>Under 70 chars</td>
+                <td>100 chars (5,000 description)</td>
+                <td>Search &amp; suggested views trim past 70 chars</td>
+              </tr>
+              <tr>
+                <td><strong>LinkedIn Post</strong></td>
+                <td>140 chars (mobile fold)</td>
+                <td>3,000 chars</td>
+                <td>Feed collapses post behind <code>...see more</code></td>
+              </tr>
+              <tr>
+                <td><strong>X (Twitter) Post</strong></td>
+                <td>260 weighted chars</td>
+                <td>280 weighted chars (free)</td>
+                <td>URLs count as 23 chars; emojis/CJK count as 2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="content-section">
+      <div class="container">
+        <h2>How to Check Word Count &amp; Platform Cutoffs in 3 Steps</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Type or Paste Your Text</h3>
+            <p>Write or paste an article, SEO title, social caption, or YouTube Shorts script into the editor.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Check Live Platform Bars &amp; Pacing</h3>
+            <p>Watch real-time limits for Google titles, meta descriptions, Instagram 125-character hooks, X weighted characters, and speaking duration at your chosen WPM pace.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Refine Keywords, Copy, or Export</h3>
+            <p>Review readability and keyword density, strip hidden Unicode via <a href="../day-01-cleanpaste/">CleanPaste</a> if alerted, and copy your final text or export a JSON stats summary.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="content-section alt-bg">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does WordPulse upload or store my writing on a server?</summary>
+            <p>No. WordPulse calculates every word count, pixel width, and readability score locally inside your browser. Draft auto-saving uses only your own browser localStorage and can be cleared anytime.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why does Google SEO Title show pixels as well as characters?</summary>
+            <p>Google truncates search result titles by horizontal pixel width (roughly 600px on desktop) rather than a strict character number. Wide letters like W and M take more space than narrow letters like i and l, so WordPulse estimates both characters and pixels.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does WordPulse calculate YouTube Shorts and Reels speaking time?</summary>
+            <p>By default WordPulse estimates spoken script length at 150 words per minute—the practical pace for punchy short-form narration—and lets you switch between 130, 150, or 180 WPM while flagging scripts under 60 seconds.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How are X (Twitter) weighted characters counted?</summary>
+            <p>On standard X posts (280 limit), WordPulse follows X weighting rules: URLs count as 23 characters regardless of link length, standard Latin text counts as 1, and emojis or CJK characters count as 2.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What should I do if WordPulse flags hidden Unicode characters?</summary>
+            <p>Hidden characters like zero-width spaces (<code>U+200B</code>) or non-breaking spaces copied from AI tools or PDFs can skew character counts and break code. Click the built-in <a href="../day-01-cleanpaste/">CleanPaste</a> link to strip them in one click.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>WordPulse</strong> — Day 2 of <strong>100 Days, 100 Tools</strong> by <strong>RigelSpur</strong>.
+        <p class="footer-note">
+          Built with zero tracking, zero ads, and 100% browser-only execution. Need custom content QA or CMS tooling for your team? Let’s talk.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="../day-01-cleanpaste/">Day 1: CleanPaste</a>
+        <a href="#platform-table">2026 Limits</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
